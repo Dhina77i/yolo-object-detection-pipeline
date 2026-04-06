@@ -1,0 +1,10 @@
+path: dataset
+
+train: images/train
+val: images/val
+
+names:
+  0: forklift
+  1: pallet_lifter
+  2: person
+  3: traffic_cone
